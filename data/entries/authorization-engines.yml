@@ -40,10 +40,10 @@
 
 - name: Cerbos
   url: https://github.com/cerbos/cerbos
-  description: Stateless policy decision point driven by YAML policies, deployed as a sidecar or service and queried over gRPC or HTTP.
+  description: Policy decision point that evaluates YAML and CEL policies, with policy tests and audit logs, deployed as a sidecar or service over gRPC or HTTP.
   tags: [oss]
   added: 2026-11-10
-  verified: 2026-11-10
+  verified: 2026-12-11
 
 - name: Topaz
   url: https://www.topaz.sh/

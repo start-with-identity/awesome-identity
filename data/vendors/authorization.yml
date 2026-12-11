@@ -21,10 +21,10 @@
 
 - name: Cerbos
   url: https://www.cerbos.dev/
-  description: "Open-source policy decision point with Cerbos Hub, a managed service for authoring, testing, and distributing policies."
-  tags: [oss]
+  description: "Authorization management platform that lets teams authorize every identity and govern every action across applications, gateways, workloads and AI agents."
+  tags: [oss, freemium]
   added: 2026-11-10
-  verified: 2026-11-10
+  verified: 2026-12-11
 
 - name: Oso
   url: https://www.osohq.com/
