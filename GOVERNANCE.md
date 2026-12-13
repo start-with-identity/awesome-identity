@@ -1,6 +1,6 @@
 # Governance
 
-Awesome Identity is run in the open by the [Start With Identity](https://startwithidentity.com) community. This page explains who decides what and how disagreements are settled.
+Awesome Identity is run in the open by the [Start with Identity](https://startwithidentity.com) community. This page explains who decides what and how disagreements are settled.
 
 ## Maintainers
 
@@ -19,7 +19,7 @@ Regular contributors who review well and know the field are invited to become ma
 
 - No entry is paid for, featured, highlighted, or ranked.
 - No sponsorship slots, affiliate links, or referral parameters, ever.
-- Start With Identity's own resources follow the same rules as everyone else. They are not listed in the tool or vendor sections, and only a small number of unique public datasets may appear in the data section.
+- Start with Identity's own resources follow the same rules as everyone else. They are not listed in the tool or vendor sections, and only a small number of unique public datasets may appear in the data section.
 - If the project ever accepts donations, the money pays for maintenance only and buys no placement.
 
 ## Disagreements

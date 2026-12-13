@@ -35,14 +35,14 @@
 
 - name: Identity Breach Database
   url: https://startwithidentity.com/breaches/incidents/
-  description: Maintained by Start With Identity, a filterable record of breaches since 2021 where identity was the way in, each linked to primary sources.
+  description: Maintained by Start with Identity, a filterable record of breaches since 2021 where identity was the way in, each linked to primary sources.
   tags: [free]
   added: 2026-11-10
   verified: 2026-11-10
 
 - name: Identity CVE Catalog
   url: https://startwithidentity.com/cves/
-  description: Maintained by Start With Identity, a catalog of authentication and IAM CVEs such as SAML and JWT signature bypasses and Kerberos flaws.
+  description: Maintained by Start with Identity, a catalog of authentication and IAM CVEs such as SAML and JWT signature bypasses and Kerberos flaws.
   tags: [free]
   added: 2026-11-10
   verified: 2026-11-10

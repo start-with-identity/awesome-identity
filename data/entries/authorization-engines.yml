@@ -25,7 +25,7 @@
 - name: SpiceDB
   url: https://authzed.com/spicedb
   repo: https://github.com/authzed/spicedb
-  description: Zanzibar-style permissions database from AuthZed with a schema language, consistency tokens, and Postgres, CockroachDB, or Spanner storage.
+  description: Zanzibar-style permissions database from AuthZed with a schema language, consistency tokens, and PostgreSQL, CockroachDB, or Spanner storage.
   tags: [oss]
   added: 2026-11-10
   verified: 2026-11-10

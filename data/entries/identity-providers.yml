@@ -46,12 +46,6 @@
   tags: [oss]
   added: 2026-11-10
   verified: 2026-11-10
-- name: Gravitee Access Management
-  url: https://github.com/gravitee-io/gravitee-access-management
-  description: Java IAM server from the Gravitee API platform covering OAuth 2.0, OIDC, SAML, MFA, and user management.
-  tags: [oss]
-  added: 2026-11-10
-  verified: 2026-11-10
 - name: Hanko
   url: https://www.hanko.io/
   repo: https://github.com/teamhanko/hanko
@@ -139,7 +133,7 @@
 - name: Rauthy
   url: https://sebadob.github.io/rauthy/
   repo: https://github.com/sebadob/rauthy
-  description: Lightweight OIDC provider in Rust with passkey and MFA support, an admin UI, and embedded Hiqlite or Postgres storage.
+  description: Lightweight OIDC provider in Rust with passkey and MFA support, an admin UI, and embedded Hiqlite or PostgreSQL storage.
   tags: [oss]
   added: 2026-11-10
   verified: 2026-11-10

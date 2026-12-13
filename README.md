@@ -3,7 +3,7 @@
 
 > A curated, vendor-neutral list of identity and access management resources.
 
-Standards, open-source projects, security research, vendors, and learning material for people who build, run, and attack identity systems. Maintained by the [Start With Identity](https://startwithidentity.com) community and anyone who sends a pull request.
+Standards, open-source projects, security research, vendors, and learning material for people who build, run, and attack identity systems. Written for identity engineers, architects, security teams, developers, and people moving into identity work. Maintained by the [Start with Identity](https://startwithidentity.com) community and anyone who sends a pull request.
 
 Inclusion is not endorsement. No entry is paid for. Vendors are listed alphabetically with a neutral description, and every listing follows the same [inclusion rules](CONTRIBUTING.md#what-gets-in).
 
@@ -253,7 +253,6 @@ Projects under an OSI-approved license with a commit or release in the last 12 m
 - [Authgear](https://github.com/authgear/authgear-server) `OSS` - Customer-facing auth server in Go with passwordless, passkey, and social login, issuing OIDC tokens and including an admin portal.
 - [Casdoor](https://casdoor.ai/) `OSS` - Go and React auth server with a web UI, acting as an OAuth 2.0, OIDC, SAML, CAS, and LDAP provider with many upstream connectors.
 - [Dex](https://dexidp.io/) `OSS` - CNCF OpenID Connect provider that federates to LDAP, SAML, GitHub, and other upstreams; common for Kubernetes cluster login.
-- [Gravitee Access Management](https://github.com/gravitee-io/gravitee-access-management) `OSS` - Java IAM server from the Gravitee API platform covering OAuth 2.0, OIDC, SAML, MFA, and user management.
 - [Hanko](https://www.hanko.io/) `OSS` - Self-hostable auth backend with passkeys, passcodes, and social login, plus drop-in web components for the login UI.
 - [Hexclave](https://www.hexclave.com/) `OSS` - Auth and user management platform formerly called Stack Auth, with AGPL server components and MIT-licensed Next.js and React SDKs.
 - [Janssen Project](https://docs.jans.io/) `OSS` - Linux Foundation continuation of the Gluu Server, a modular OAuth 2.0 and OpenID Connect server with FIDO2 and Cedar-based policy hooks.
@@ -267,7 +266,7 @@ Projects under an OSI-approved license with a commit or release in the last 12 m
 - [Ory Polis](https://www.ory.com/polis) `OSS` - Bridge formerly known as BoxyHQ SAML Jackson that turns enterprise SAML logins into an OAuth 2.0 flow, with Directory Sync support.
 - [Pocket ID](https://pocket-id.org/) `OSS` - Small OIDC provider for homelabs and small teams where users sign in only with passkeys, no passwords.
 - [privacyIDEA](https://www.privacyidea.org/) `OSS` - MFA server that manages OTP, push, WebAuthn, and SMS tokens and checks them for VPNs, RADIUS clients, and IdPs via plugins.
-- [Rauthy](https://sebadob.github.io/rauthy/) `OSS` - Lightweight OIDC provider in Rust with passkey and MFA support, an admin UI, and embedded Hiqlite or Postgres storage.
+- [Rauthy](https://sebadob.github.io/rauthy/) `OSS` - Lightweight OIDC provider in Rust with passkey and MFA support, an admin UI, and embedded Hiqlite or PostgreSQL storage.
 - [SATOSA](https://github.com/IdentityPython/SATOSA) `OSS` - Python proxy that translates between SAML2, OpenID Connect, and OAuth 2.0 so services on one protocol can use IdPs on another.
 - [Shibboleth Identity Provider](https://www.shibboleth.net/) `OSS` - SAML IdP widely deployed in research and education federations, with an OIDC extension and attribute release controls.
 - [SimpleSAMLphp](https://simplesamlphp.org/) `OSS` - PHP application that can run as a SAML 2.0 IdP or SP, with modules for LDAP, SQL, and other auth sources.
@@ -439,7 +438,7 @@ Projects under an OSI-approved license with a commit or release in the last 12 m
 - [Oso](https://github.com/osohq/oso) `OSS` `Archived` - Archived open source library that embedded the Polar policy language in applications; its maintainers now point users to the hosted Oso Cloud.
 - [Permify](https://permify.co/) `OSS` - Zanzibar-inspired authorization service whose schema DSL mixes relationship and attribute rules, served over gRPC and REST under AGPL-3.0.
 - [Regorus](https://github.com/microsoft/regorus) `OSS` - Rego interpreter written in Rust by Microsoft, small enough to embed OPA-compatible policy evaluation without a Go runtime.
-- [SpiceDB](https://authzed.com/spicedb) `OSS` - Zanzibar-style permissions database from AuthZed with a schema language, consistency tokens, and Postgres, CockroachDB, or Spanner storage.
+- [SpiceDB](https://authzed.com/spicedb) `OSS` - Zanzibar-style permissions database from AuthZed with a schema language, consistency tokens, and PostgreSQL, CockroachDB, or Spanner storage.
 - [Topaz](https://www.topaz.sh/) `OSS` - Local authorization service that pairs an OPA decision engine with a built-in directory for Zanzibar-style relationship data.
 
 ### Directory and Provisioning
@@ -869,8 +868,8 @@ People with a public body of identity work such as specs, books, talks, or open 
 - [eduGAIN Entities Database](https://technical.edugain.org/entities) `Free` - Searchable list of identity providers and service providers published through the eduGAIN interfederation of research and education federations.
 - [eIDAS Trusted List Browser](https://eidas.ec.europa.eu/efda/tl-browser/) `Free` `Gov` - European Commission browser for the national lists of qualified trust service providers under eIDAS and their services in each member state.
 - [Have I Been Pwned](https://haveibeenpwned.com/) `Freemium` - Searchable index of accounts exposed in public data breaches, with domain monitoring and an API for checking email addresses.
-- [Identity Breach Database](https://startwithidentity.com/breaches/incidents/) `Free` - Maintained by Start With Identity, a filterable record of breaches since 2021 where identity was the way in, each linked to primary sources.
-- [Identity CVE Catalog](https://startwithidentity.com/cves/) `Free` - Maintained by Start With Identity, a catalog of authentication and IAM CVEs such as SAML and JWT signature bypasses and Kerberos flaws.
+- [Identity Breach Database](https://startwithidentity.com/breaches/incidents/) `Free` - Maintained by Start with Identity, a filterable record of breaches since 2021 where identity was the way in, each linked to primary sources.
+- [Identity CVE Catalog](https://startwithidentity.com/cves/) `Free` - Maintained by Start with Identity, a catalog of authentication and IAM CVEs such as SAML and JWT signature bypasses and Kerberos flaws.
 - [Kantara Trust Status List](https://kantarainitiative.org/trust-status-list/) `Free` - Kantara Initiative list of identity providers and services certified against its assurance frameworks, including NIST 800-63 classes.
 - [OpenID Certification](https://openid.net/certification/) `Free` - OpenID Foundation program pages listing implementations certified against OpenID Connect, FAPI, and related conformance profiles.
 - [Passkeys Directory](https://passkeys.directory/) `Free` - Community-driven index of websites, apps, and services that let users sign in with passkeys, run by the 2FA Directory team.
@@ -881,7 +880,7 @@ People with a public body of identity work such as specs, books, talks, or open 
 
 - [Awesome IAM](https://github.com/kdeldycke/awesome-iam) - Reading list on identity, authentication, and access control concepts.
 - [Awesome OpenID Connect](https://github.com/cerberauth/awesome-openid-connect) - OpenID Connect providers, libraries, and tools.
-- [Awesome Security](https://github.com/sindresorhus/awesome-security) - General security software, libraries, and documents.
+- [Awesome Security](https://github.com/sbilly/awesome-security) - General security software, libraries, and documents.
 
 ## Contributing
 
@@ -890,3 +889,5 @@ Entries live in `data/` as small YAML files and this page is generated from them
 Found a dead link or a wrong description? [Report it](https://github.com/start-with-identity/awesome-identity/issues/new/choose).
 
 Questions and ideas go to [Discussions](https://github.com/start-with-identity/awesome-identity/discussions). Everyone taking part is expected to follow the [code of conduct](CODE_OF_CONDUCT.md).
+
+This list is maintained by [Start with Identity](https://startwithidentity.com/about/), a free, vendor-neutral, non-profit community for identity and access management practitioners. The site publishes guides, standards explainers, a glossary, and daily identity news, and the weekly [newsletter](https://startwithidentity.com/newsletter/) rounds up what changed. The community also runs a read-only [MCP server](https://github.com/start-with-identity/mcp-server) that gives AI assistants identity knowledge with source links.

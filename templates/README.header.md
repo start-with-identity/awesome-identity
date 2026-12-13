@@ -2,7 +2,7 @@
 
 > A curated, vendor-neutral list of identity and access management resources.
 
-Standards, open-source projects, security research, vendors, and learning material for people who build, run, and attack identity systems. Maintained by the [Start With Identity](https://startwithidentity.com) community and anyone who sends a pull request.
+Standards, open-source projects, security research, vendors, and learning material for people who build, run, and attack identity systems. Written for identity engineers, architects, security teams, developers, and people moving into identity work. Maintained by the [Start with Identity](https://startwithidentity.com) community and anyone who sends a pull request.
 
 Inclusion is not endorsement. No entry is paid for. Vendors are listed alphabetically with a neutral description, and every listing follows the same [inclusion rules](CONTRIBUTING.md#what-gets-in).
 
