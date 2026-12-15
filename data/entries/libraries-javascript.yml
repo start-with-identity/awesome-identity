@@ -145,3 +145,11 @@
   language: TypeScript
   added: 2026-11-10
   verified: 2026-11-10
+- name: "@usagerail/node"
+  url: https://usagerail.com/docs
+  repo: https://github.com/usagerail/sdk
+  description: API key middleware for Express, Hono, Fastify, and Next.js that checks keys locally against hashes synced from UsageRail's hosted service.
+  tags: [oss]
+  language: TypeScript
+  added: 2026-12-15
+  verified: 2026-12-15
