@@ -64,3 +64,11 @@
   language: C#
   added: 2026-11-10
   verified: 2026-11-10
+- name: ZeroProofly
+  url: https://magna-nz.github.io/zeroproofly/
+  repo: https://github.com/magna-nz/zeroproofly
+  description: Issuer and verifier for age checks and other yes/no facts using zero-knowledge proofs, built on ISO mdoc, OpenID4VCI, and OpenID4VP.
+  tags: [oss]
+  language: C#
+  added: 2027-01-01
+  verified: 2027-01-01
