@@ -313,3 +313,9 @@
   added: 2026-11-10
   verified: 2026-11-10
 
+- name: secuveri
+  url: https://secuveri.com/
+  description: "Swiss KYC and age verification API with ID document checks, NFC chip reading, selfie liveness, face match, and AML screening."
+  tags: [freemium]
+  added: 2027-01-02
+  verified: 2027-01-02
